@@ -1,0 +1,1 @@
+[Link to Original Reddit Thread](https://www.reddit.com/r/ProgrammerHumor/comments/oa8chw/australian_programming_language/)
